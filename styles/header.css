@@ -1,0 +1,29 @@
+header {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+
+	background-color: var(--main-color2);
+}
+
+.nav__container {
+	display: flex;
+	flex-direction: row;
+	text-decoration: none;
+	color: var(--text-color);
+}
+
+.nav__button {
+	margin: 5px;
+	padding: 10px;
+	border-radius: 7px;
+	background-color: var(--element-color);
+
+	text-decoration: none;
+	color: var(--text-color);
+}
+
+.nav__button:hover {
+	background-color: var(--element-color2);
+	color: var(--text-active);
+}

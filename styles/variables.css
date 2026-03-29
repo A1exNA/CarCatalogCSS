@@ -1,0 +1,10 @@
+:root {
+	color-scheme: light dark;
+
+	--main-color: light-dark(oklch(100% 0 0), oklch(15% 0 0));
+	--main-color2: light-dark(oklch(85% 0 0), oklch(0% 0 0));
+	--element-color: light-dark(oklch(75% 0 0), oklch(25% 0 0));
+	--element-color2: light-dark(oklch(70% 0 0), oklch(30% 0 0));
+	--text-color: light-dark(oklch(0% 0 0), oklch(100% 0 0));
+	--text-active: oklch(60% 0.25 30);
+}
